@@ -1,1 +1,0 @@
-Cuaderno del laboratorio 6 y 7
